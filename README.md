@@ -31,28 +31,6 @@
 
 ---
 
-### 🚀 Currently Shipping
-> *the stack is a scatter plot, not a career path*
-
-- 🦅 [roost](https://github.com/ENC4YP7ED/roost) — Go + TypeScript game server panel, wings-compatible successor to Pterodactyl, Pelican and Pyrodactyl. One static binary, one SQLite file, built-in database viewer, automatic HTTPS. The kind of project where "just one more feature" is a lifestyle.
-- 🗃️ [GoTypeMyAdmin](https://github.com/ENC4YP7ED/GoTypeMyAdmin) `v0.1.0` — phpMyAdmin reimagined in Go + TypeScript with an OLED-black UI and a hand-rolled component library. Shipped one version. Iconic.
-- 🦀 [squrust](https://github.com/ENC4YP7ED/squrust) — a drop-in, async, SQLite-compatible database engine in Rust. It reads real `.db` files and `LD_PRELOAD`s itself as `libsqlite3`. That's not a hack, that's confidence.
-- 🎙️ [hyperx-quadcast-s-knob](https://github.com/ENC4YP7ED/hyperx-quadcast-s-knob) — makes the knob on my QuadCast S change mic gain instead of speaker volume. HyperX couldn't. A weekend could.
-- 📺 [IMDBx](https://github.com/ENC4YP7ED/IMDBx) `v1.1.5` — titles, ratings, air dates and cover art for every episode of any show. Five releases in one day once. Nobody asked what happened.
-- 🎞️ [-rustmpeg](https://github.com/ENC4YP7ED/-rustmpeg) and a pile of Minecraft mods I keep telling myself I'm done with
-
-**Notable lore:**
-- The Python era: LabyConnectPy went from `v0.1.0` to `v4.4.11` in six weeks. Then the rewrites started.
-- `betasharp` — Minecraft Beta 1.7.3 ported to C#. Why? "Why not" is a valid architecture decision.
-- `nvidium` fork — I now maintain a fork of a Minecraft rendering backend. My GPU fans have opinions about this.
-- The `-rustmpeg` repo name starts with a dash. Git has thoughts. I do not listen.
-
-> *lines of code written by me: 0*
-> *accountability for all of the above: fully mine*
-> *hours of sleep lost: classified*
-
----
-
 ### 🧰 Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
